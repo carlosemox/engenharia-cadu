@@ -64,7 +64,9 @@ Read https://raw.githubusercontent.com/carlosemox/engenharia-cadu/main/i18n/P07.
 Inventory this environment and prepare only the configurations authorized for my project. Distinguish installed, configured, accessible and verified. Respond in English.
 ```
 
-These are instructions for an agent, not shell commands. Reading, editing and execution depend on available tools and permissions. None of these shortcuts automatically publishes your application.
+These are instructions for an agent, not shell commands.
+
+Canonical Portuguese P07 source: https://raw.githubusercontent.com/carlosemox/engenharia-cadu/main/p/P07.md. Reading, editing and execution depend on available tools and permissions. None of these shortcuts automatically publishes your application.
 
 <!-- section:metodo -->
 ## 02 / Shape the product before growing the codebase
