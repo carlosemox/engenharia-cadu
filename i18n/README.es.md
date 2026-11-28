@@ -64,7 +64,9 @@ Read https://raw.githubusercontent.com/carlosemox/engenharia-cadu/main/i18n/P07.
 Haz un inventario del entorno y prepara solo las configuraciones autorizadas para mi proyecto. Distingue instalado, configurado, accesible y verificado. Responde en español.
 ```
 
-Estos textos son instrucciones para un agente, no comandos del shell. La lectura, la edición y la ejecución dependen de las herramientas y los permisos disponibles. Ninguno de estos accesos publica automáticamente tu aplicación.
+Estos textos son instrucciones para un agente, no comandos del shell.
+
+Fuente canónica portuguesa del P07: https://raw.githubusercontent.com/carlosemox/engenharia-cadu/main/p/P07.md. La lectura, la edición y la ejecución dependen de las herramientas y los permisos disponibles. Ninguno de estos accesos publica automáticamente tu aplicación.
 
 <!-- section:metodo -->
 ## 02 / Da forma al producto antes de ampliar el código
