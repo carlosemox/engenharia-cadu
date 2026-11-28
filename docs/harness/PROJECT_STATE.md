@@ -1,3 +1,7 @@
+## Atualização de contexto — 2026-11-28
+
+Cadu informou que a estação de trabalho em uso agora é Windows. Isso substitui o Mac como estação atual do usuário, mas não comprova que o checkout desta central ou de qualquer produto esteja nessa máquina. P07 deve inventariar sistema, shell, caminhos, runtimes, branch e estado real do checkout antes de execução local. O ambiente desta atualização da central permanece CLOUD_CODE/Web; não houve instalação, migração de harness, ativação do Ollama ou habilitação de execução 24/7. Os checkpoints Mac/Ollama abaixo são históricos.
+
 # Estado do projeto
 
 PROJECT=engenharia-cadu
