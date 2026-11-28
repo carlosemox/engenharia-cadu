@@ -1,4 +1,4 @@
-# Development environments and agents — V1
+# Development environments and agents — V1.1
 
 ## Mandatory gate
 
