@@ -8,11 +8,11 @@ Convierte tu visión de negocio en un producto que puedas comprender, revisar y 
 
 Tú aportas el problema, el briefing y las referencias. El método organiza la siguiente decisión. El agente ejecuta dentro del alcance autorizado. El proyecto conserva los requisitos, el código y las pruebas de lo realizado.
 
-[INICIAR UN PRODUCTO →](../p/P01.md) · [ORGANIZAR UN PROYECTO EXISTENTE](https://github.com/carlosemox/engenharia-cadu-adocao) · [PREPARAR EL ENTORNO](../p/P07.md) · [ABRIR EL SITIO](https://carlosemox.github.io/engenharia-cadu/es/)
+[INICIAR UN PRODUCTO →](../p/P01.md) · [ORGANIZAR UN PROYECTO EXISTENTE](https://github.com/carlosemox/engenharia-cadu-adocao) · [PREPARAR EL ENTORNO](P07.es.md) · [ABRIR EL SITIO](https://carlosemox.github.io/engenharia-cadu/es/)
 
 Codex como principal · colaboración selectiva · diseño desde el briefing · economía de contexto · seguridad por etapas.
 
-> La presentación está disponible en tres idiomas. El portugués de Brasil es la base editorial de Engenharia Cadu. Los procedimientos y las guías conservan sus idiomas actuales; el prompt universal de seguridad S01 está en inglés. Elegir un idioma aquí no traduce ni modifica automáticamente los comandos.
+> La presentación, la política de entornos y P07 están disponibles en portugués, inglés y español. Los demás procedimientos conservan sus fuentes canónicas; use las traducciones vinculadas cuando estén disponibles. Elegir un idioma no cambia automáticamente las herramientas, los comandos ni el entorno.
 
 <!-- section:historia -->
 ## 00 / Una idea no debería perderse entre conversaciones
@@ -34,7 +34,7 @@ La propuesta no consiste en producir documentos por obligación. Consiste en con
 |---|---|---|
 | Tengo una idea o un briefing | [P01 — Descubrimiento del producto](../p/P01.md) | Entendimiento compartido, carencias relevantes y dirección para la primera versión. |
 | Ya existe una aplicación | [Adopción de proyectos](https://github.com/carlosemox/engenharia-cadu-adocao/blob/main/read.md) | Diagnóstico del proyecto y plan revisable antes de cambiar código, estructura o datos. |
-| Necesito preparar el equipo | [P07 — Entorno y capacidades](../p/P07.md) | Inventario de lo disponible y configuración de lo autorizado. |
+| Necesito preparar el equipo | [P07 — Entorno y capacidades](P07.es.md) | Inventario de lo disponible y configuración de lo autorizado. |
 | Necesito una tarea específica | [P00 — Elegir el camino](../p/P00.md) | El procedimiento pertinente, sin ejecutar toda la metodología. |
 
 ### Proyecto nuevo: el briefing es un punto de partida, no trabajo perdido
@@ -60,7 +60,7 @@ Debes poder ver qué pretende hacer el producto, qué está implementado, qué s
 ### Entorno: configurar no es suponer
 
 ```text
-Read https://raw.githubusercontent.com/carlosemox/engenharia-cadu/main/p/P07.md
+Read https://raw.githubusercontent.com/carlosemox/engenharia-cadu/main/i18n/P07.es.md
 Haz un inventario del entorno y prepara solo las configuraciones autorizadas para mi proyecto. Distingue instalado, configurado, accesible y verificado. Responde en español.
 ```
 
@@ -194,7 +194,7 @@ Utiliza la biblioteca completa como mapa, no como un texto para pegar entero. Lo
 | [P04](../p/P04.md) | Definir requisitos, reglas y criterios de aceptación. |
 | [P05](../p/P05.md) | Especificar flujos, experiencia y sistema de diseño. |
 | [P06](../p/P06.md) | Definir arquitectura, datos, contratos y seguridad. |
-| [P07](../p/P07.md) | Inventariar y preparar equipo, cuentas y clientes. |
+| [P07](P07.es.md) | Inventariar y preparar equipo, cuentas y clientes. |
 | [P08](../p/P08.md) | Seleccionar agentes, herramientas, servicios y API. |
 | [P09](../p/P09.md) | Preparar la base y el repositorio del producto nuevo. |
 | [P10](../p/P10.md) | Configurar entornos, CI e integraciones aprobadas. |
@@ -263,13 +263,13 @@ Sin acceso al entorno, el agente puede explicar y especificar, pero no comprobar
 
 [Estado operativo](../OPERACAO.md) · [Mapa de la central](../MAPA_DA_CENTRAL.md) · [Escenarios de evaluación](../avaliacoes/CENARIOS.md) · [Validación S01](../modulos/seguranca/validacao/RESULTADOS.md)
 
-### Codex + Ollama en Mac — preparación aprobada
+### Estación de trabajo Windows — contexto actual
 
-Preparación aprobada por Cadu; instalación, modelo y aislamiento requieren pruebas en el Mac. El supervisor autónomo no está activo.
+El usuario indicó que ahora utiliza Windows. Esto actualiza el contexto del equipo, pero no demuestra que el checkout, los runtimes o el harness estén disponibles allí. Ejecute P07 en el checkout real antes de actuar; registre Windows nativo, WSL, contenedor u host remoto según lo observado.
 
-**1.2.0 · 2026-11-08T15:45:08-03:00 · America/Sao_Paulo**
+La preparación de Mac/Ollama permanece como antecedente en [su registro de piloto](https://carlosemox.github.io/engenharia-cadu/supervisor-mac/index.es.html). No reutilice rutas de macOS ni convierta automáticamente un LaunchAgent. El cambio no activa Ollama, un supervisor ni ejecución 24/7. La persistencia en Windows requiere verificar compatibilidad, límites y recuperación.
 
-[Abrir el piloto](https://carlosemox.github.io/engenharia-cadu/supervisor-mac/index.es.html)
+**Actualización del método · 2026-11-28 · 3.1.0**
 
 ### Capacidades de marketing seleccionadas
 
@@ -295,7 +295,7 @@ El mejor punto de partida es el siguiente resultado útil: comprender el product
 
 ## Entornos y agentes de desarrollo
 
-Antes de iniciar cualquier proyecto, elija el entorno: **Terminal**, **aplicación del ordenador/Mac** o **Cloud Code**.
+Antes de iniciar un proyecto, registre el entorno real: **Terminal**, **aplicación de escritorio en Windows o Mac** o **Cloud Code**. Si el sistema operativo ya se conoce, no vuelva a preguntarlo; confirme solo la interfaz que aún no esté definida.
 
 - **Codex:** coordinación, integración y revisión final.
 - **Cloud Code:** Cloud Run, Kubernetes, GKE, Skaffold y APIs de Google Cloud.
