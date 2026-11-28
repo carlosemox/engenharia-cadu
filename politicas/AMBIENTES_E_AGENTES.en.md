@@ -5,10 +5,12 @@
 At the start of a session or when taking over a project, confirm:
 
 1. **Terminal** — direct CLI, Git, scripts and tests.
-2. **Computer/Mac application** — local IDE or application with interactive editing and visual review.
+2. **Desktop application (Windows or Mac)** — local IDE or application with interactive editing and visual review.
 3. **Cloud Code** — VS Code, IntelliJ/JetBrains or Cloud Shell, especially for Cloud Run, Kubernetes, GKE, APIs and Google Cloud resources.
 
 Record the selected environment in the project state or checkpoint before writing code.
+
+If the user has already stated the workstation operating system, do not ask again. Record only observed facts: native Windows, WSL, a container or remote host. The shell, paths, runtimes and checkout state still need verification in the actual environment. Do not reuse macOS paths or LaunchAgent instructions on Windows. For persistent execution, inspect the existing runner and its controls before selecting an OS-compatible mechanism; do not start duplicates.
 
 ## Roles
 
