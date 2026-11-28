@@ -12,7 +12,7 @@ You bring the problem, the brief and the references. The method structures the n
 
 Codex leads · selective collaboration · design in the brief · context efficiency · security throughout the work.
 
-> The presentation is available in three languages. Brazilian Portuguese is the editorial baseline for Engenharia Cadu. Linked procedures and guides retain their current languages; the S01 universal security prompt is in English. Selecting a language here does not automatically translate or change the underlying commands.
+> The overview, environments policy and P07 are available in Portuguese, English and Spanish. Other procedures retain their canonical sources; use linked translations where available. Selecting a language does not automatically change tools, commands or the execution environment.
 
 <!-- section:historia -->
 ## 00 / An idea should not get lost between conversations
@@ -263,13 +263,13 @@ Without environment access, an agent can explain and specify, but cannot prove c
 
 [Operational status](../OPERACAO.md) · [Central map](../MAPA_DA_CENTRAL.md) · [Evaluation scenarios](../avaliacoes/CENARIOS.md) · [S01 validation](../modulos/seguranca/validacao/RESULTADOS.md)
 
-### Codex + Ollama on Mac — preparation approved
+### Windows workstation — current context
 
-Preparation approved by Cadu; installation, model and isolation require tests on the Mac. The unattended supervisor is not active.
+The user has stated that the current workstation is Windows. This updates the machine context but does not prove the checkout, runtimes or harness are available there. Run P07 against the actual checkout before acting; record native Windows, WSL, a container or a remote host according to observed evidence.
 
-**1.2.0 · 2026-11-08T15:45:08-03:00 · America/Sao_Paulo**
+The Mac/Ollama preparation remains historical in [its pilot record](https://carlosemox.github.io/engenharia-cadu/supervisor-mac/index.en.html). Do not reuse macOS paths or convert a LaunchAgent automatically. Changing workstations does not activate Ollama, a supervisor or 24/7 execution. Windows persistence requires verified compatibility, limits and recovery.
 
-[Open the pilot](https://carlosemox.github.io/engenharia-cadu/supervisor-mac/index.en.html)
+**Method update · 2026-11-28 · 3.1.0**
 
 ### Selected marketing capabilities
 
@@ -295,7 +295,7 @@ The best starting point is the next useful outcome: understand the product, reco
 
 ## Development environments and agents
 
-Before starting any project, choose the environment: **Terminal**, **Computer/Mac application** or **Cloud Code**.
+Before starting a project, record the actual environment: **Terminal**, **desktop application on Windows or Mac**, or **Cloud Code**. If the operating system is already known, do not ask again; confirm only an interface that is still unknown.
 
 - **Codex:** coordination, integration and final review.
 - **Cloud Code:** Cloud Run, Kubernetes, GKE, Skaffold and Google Cloud APIs.
