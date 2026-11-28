@@ -12,7 +12,7 @@ Tú aportas el problema, el briefing y las referencias. El método organiza la s
 
 Codex como principal · colaboración selectiva · diseño desde el briefing · economía de contexto · seguridad por etapas.
 
-> La presentación está disponible en tres idiomas. El portugués de Brasil es la base editorial de Engenharia Cadu. Los procedimientos y las guías conservan sus idiomas actuales; el prompt universal de seguridad S01 está en inglés. Elegir un idioma aquí no traduce ni modifica automáticamente los comandos.
+> La presentación, la política de entornos y P07 están disponibles en portugués, inglés y español. Los demás procedimientos conservan sus fuentes canónicas; use las traducciones vinculadas cuando estén disponibles. Elegir un idioma no cambia automáticamente las herramientas, los comandos ni el entorno.
 
 <!-- section:historia -->
 ## 00 / Una idea no debería perderse entre conversaciones
@@ -263,13 +263,13 @@ Sin acceso al entorno, el agente puede explicar y especificar, pero no comprobar
 
 [Estado operativo](../OPERACAO.md) · [Mapa de la central](../MAPA_DA_CENTRAL.md) · [Escenarios de evaluación](../avaliacoes/CENARIOS.md) · [Validación S01](../modulos/seguranca/validacao/RESULTADOS.md)
 
-### Codex + Ollama en Mac — preparación aprobada
+### Estación de trabajo Windows — contexto actual
 
-Preparación aprobada por Cadu; instalación, modelo y aislamiento requieren pruebas en el Mac. El supervisor autónomo no está activo.
+El usuario indicó que ahora utiliza Windows. Esto actualiza el contexto del equipo, pero no demuestra que el checkout, los runtimes o el harness estén disponibles allí. Ejecute P07 en el checkout real antes de actuar; registre Windows nativo, WSL, contenedor u host remoto según lo observado.
 
-**1.2.0 · 2026-11-08T15:45:08-03:00 · America/Sao_Paulo**
+La preparación de Mac/Ollama permanece como antecedente en [su registro de piloto](https://carlosemox.github.io/engenharia-cadu/supervisor-mac/index.es.html). No reutilice rutas de macOS ni convierta automáticamente un LaunchAgent. El cambio no activa Ollama, un supervisor ni ejecución 24/7. La persistencia en Windows requiere verificar compatibilidad, límites y recuperación.
 
-[Abrir el piloto](https://carlosemox.github.io/engenharia-cadu/supervisor-mac/index.es.html)
+**Actualización del método · 2026-11-28 · 3.1.0**
 
 ### Capacidades de marketing seleccionadas
 
@@ -295,7 +295,7 @@ El mejor punto de partida es el siguiente resultado útil: comprender el product
 
 ## Entornos y agentes de desarrollo
 
-Antes de iniciar cualquier proyecto, elija el entorno: **Terminal**, **aplicación del ordenador/Mac** o **Cloud Code**.
+Antes de iniciar un proyecto, registre el entorno real: **Terminal**, **aplicación de escritorio en Windows o Mac** o **Cloud Code**. Si el sistema operativo ya se conoce, no vuelva a preguntarlo; confirme solo la interfaz que aún no esté definida.
 
 - **Codex:** coordinación, integración y revisión final.
 - **Cloud Code:** Cloud Run, Kubernetes, GKE, Skaffold y APIs de Google Cloud.
