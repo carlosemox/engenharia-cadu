@@ -1,3 +1,10 @@
+## Ambiente Windows e documentação trilíngue 3.1.0 — 2026-11-28
+
+- Atualizado o gate de ambiente para Windows e Mac; sistema operacional já informado não deve ser perguntado novamente.
+- P07 distingue Windows nativo, WSL, containers e hosts remotos; impede reutilizar caminhos macOS/LaunchAgent no Windows e exige revisar persistência antes de iniciar runners.
+- README, política de ambientes, P07 e páginas de ambientes alinhados em português, inglês e espanhol.
+- O piloto Mac/Ollama permanece histórico. Não houve instalação, ativação do Ollama, migração do harness ou habilitação de execução 24/7.
+
 # 2026-11-08 — Biblioteca pública e manutenção agendada
 
 - Biblioteca de agentes e skills com interfaces PT/EN/ES, pesquisa paginada,
