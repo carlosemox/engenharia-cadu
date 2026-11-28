@@ -1,4 +1,4 @@
-# Ambientes e agentes de desenvolvimento — V1
+# Ambientes e agentes de desenvolvimento — V1.1
 
 ## Gate obrigatório
 
