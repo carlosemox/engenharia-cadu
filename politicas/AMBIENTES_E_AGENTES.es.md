@@ -1,4 +1,4 @@
-# Entornos y agentes de desarrollo — V1
+# Entornos y agentes de desarrollo — V1.1
 
 ## Puerta obligatoria
 
