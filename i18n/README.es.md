@@ -8,7 +8,7 @@ Convierte tu visión de negocio en un producto que puedas comprender, revisar y 
 
 Tú aportas el problema, el briefing y las referencias. El método organiza la siguiente decisión. El agente ejecuta dentro del alcance autorizado. El proyecto conserva los requisitos, el código y las pruebas de lo realizado.
 
-[INICIAR UN PRODUCTO →](../p/P01.md) · [ORGANIZAR UN PROYECTO EXISTENTE](https://github.com/carlosemox/engenharia-cadu-adocao) · [PREPARAR EL ENTORNO](../p/P07.md) · [ABRIR EL SITIO](https://carlosemox.github.io/engenharia-cadu/es/)
+[INICIAR UN PRODUCTO →](../p/P01.md) · [ORGANIZAR UN PROYECTO EXISTENTE](https://github.com/carlosemox/engenharia-cadu-adocao) · [PREPARAR EL ENTORNO](P07.es.md) · [ABRIR EL SITIO](https://carlosemox.github.io/engenharia-cadu/es/)
 
 Codex como principal · colaboración selectiva · diseño desde el briefing · economía de contexto · seguridad por etapas.
 
@@ -34,7 +34,7 @@ La propuesta no consiste en producir documentos por obligación. Consiste en con
 |---|---|---|
 | Tengo una idea o un briefing | [P01 — Descubrimiento del producto](../p/P01.md) | Entendimiento compartido, carencias relevantes y dirección para la primera versión. |
 | Ya existe una aplicación | [Adopción de proyectos](https://github.com/carlosemox/engenharia-cadu-adocao/blob/main/read.md) | Diagnóstico del proyecto y plan revisable antes de cambiar código, estructura o datos. |
-| Necesito preparar el equipo | [P07 — Entorno y capacidades](../p/P07.md) | Inventario de lo disponible y configuración de lo autorizado. |
+| Necesito preparar el equipo | [P07 — Entorno y capacidades](P07.es.md) | Inventario de lo disponible y configuración de lo autorizado. |
 | Necesito una tarea específica | [P00 — Elegir el camino](../p/P00.md) | El procedimiento pertinente, sin ejecutar toda la metodología. |
 
 ### Proyecto nuevo: el briefing es un punto de partida, no trabajo perdido
@@ -60,7 +60,7 @@ Debes poder ver qué pretende hacer el producto, qué está implementado, qué s
 ### Entorno: configurar no es suponer
 
 ```text
-Read https://raw.githubusercontent.com/carlosemox/engenharia-cadu/main/p/P07.md
+Read https://raw.githubusercontent.com/carlosemox/engenharia-cadu/main/i18n/P07.es.md
 Haz un inventario del entorno y prepara solo las configuraciones autorizadas para mi proyecto. Distingue instalado, configurado, accesible y verificado. Responde en español.
 ```
 
@@ -194,7 +194,7 @@ Utiliza la biblioteca completa como mapa, no como un texto para pegar entero. Lo
 | [P04](../p/P04.md) | Definir requisitos, reglas y criterios de aceptación. |
 | [P05](../p/P05.md) | Especificar flujos, experiencia y sistema de diseño. |
 | [P06](../p/P06.md) | Definir arquitectura, datos, contratos y seguridad. |
-| [P07](../p/P07.md) | Inventariar y preparar equipo, cuentas y clientes. |
+| [P07](P07.es.md) | Inventariar y preparar equipo, cuentas y clientes. |
 | [P08](../p/P08.md) | Seleccionar agentes, herramientas, servicios y API. |
 | [P09](../p/P09.md) | Preparar la base y el repositorio del producto nuevo. |
 | [P10](../p/P10.md) | Configurar entornos, CI e integraciones aprobadas. |
