@@ -5,10 +5,12 @@
 No início da sessão ou ao assumir um projeto, confirmar:
 
 1. **Terminal** — execução direta por CLI, scripts, Git e testes.
-2. **Aplicativo do computador/Mac** — IDE ou aplicativo local, com revisão visual e controle interativo.
+2. **Aplicativo do computador (Windows ou Mac)** — IDE ou aplicativo local, com revisão visual e controle interativo.
 3. **Cloud Code** — VS Code, IntelliJ/JetBrains ou Cloud Shell, especialmente para Cloud Run, Kubernetes, GKE, APIs e recursos Google Cloud.
 
 A escolha do ambiente deve ser registrada no estado/checkpoint do projeto antes de escrever código.
+
+Se o usuário já informou o sistema operacional da estação, não pergunte novamente. Registre apenas o que foi observado: Windows nativo, WSL, container ou host remoto. Shell, caminhos, runtimes e estado do checkout ainda precisam ser verificados no ambiente real. Não reutilize caminhos macOS nem instruções de LaunchAgent no Windows. Para execução persistente, inspecione o runner existente e seus controles antes de escolher mecanismo compatível com o sistema operacional; não inicie duplicatas.
 
 ## Papéis
 
