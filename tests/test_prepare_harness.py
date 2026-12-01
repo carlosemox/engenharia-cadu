@@ -19,6 +19,14 @@ class PreparationTests(unittest.TestCase):
     def setUp(self):
         self.temp = tempfile.TemporaryDirectory()
         self.addCleanup(self.temp.cleanup)
+        # Fixtures must not inherit CI/user Git LFS filters or other global
+        # configuration. Production still inspects the full effective config.
+        self.global_config = Path(self.temp.name) / 'gitconfig'
+        self.global_config.write_text('')
+        config_env = patch.dict(os.environ, {'GIT_CONFIG_GLOBAL': str(self.global_config),
+                                            'GIT_CONFIG_NOSYSTEM': '1', 'GIT_CONFIG_COUNT': '0'})
+        config_env.start()
+        self.addCleanup(config_env.stop)
         self.root = Path(self.temp.name) / 'project'
         self.root.mkdir()
         for command in (['init', '-q'], ['config', 'user.name', 'Fixture'],
@@ -218,6 +226,11 @@ class PreparationTests(unittest.TestCase):
                 finally:
                     self.git('config', '--unset', f'filter.probe.{driver}')
         self.assertFalse((self.output.parent / 'new-packet').exists())
+
+    def test_global_filter_is_also_rejected(self):
+        self.global_config.write_text('[filter "global-probe"]\n\tclean = cat\n')
+        with self.assertRaisesRegex(h.PreparationError, 'GIT_EXECUTABLE_FILTER_NOT_ALLOWED'):
+            self.prepare()
 
 
 if __name__ == '__main__':

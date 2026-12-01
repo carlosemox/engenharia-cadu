@@ -13,7 +13,7 @@ Ambiente de validação: workspace Linux hospedado. A estação informada do usu
 
 ## Validação local
 
-- `python3 -m unittest discover -s tests -q`: **226 PASS**, incluindo 16 testes do preparador.
+- `python3 -m unittest discover -s tests -q`: **227 PASS**, incluindo 17 testes do preparador.
 - `node tests/test_factory_client.cjs`: **PASS**, DOM simulado; não é ensaio de navegador.
 - `python3 scripts/supervisor.py --check`: **PASS**, READ_ONLY_PLANNER, execução NOT_STARTED.
 - `python3 scripts/validate.py`: **PASS**, 31 prompts, 71 páginas HTML e 2.907 links locais.
@@ -21,6 +21,8 @@ Ambiente de validação: workspace Linux hospedado. A estação informada do usu
 - Geradores executados: sync_prompts, build_story, organize_guides, build_factory, build_harness_docs.
 
 Revisão independente somente leitura: inicialmente bloqueou a consulta de estado Git por possível execução de filtros clean/process. Correção aplicada: inspeção dos nomes de configuração efetiva e rejeição antes de status. Regressão cobre check/out/verify, ambos os filtros e ausência de marcador de execução. Revisor encerrou P1 e aprovou o preparador no escopo revisado; não reexecutou testes.
+
+A primeira CI remota detectou configuração global de filtros no runner, herdada indevidamente pelos fixtures. Os testes agora isolam a configuração global/sistema em arquivo temporário; um teste dedicado confirma que a ferramenta de produção continua rejeitando filtros globais. Nenhuma configuração do runner ou do usuário é removida.
 
 ## Limites da evidência
 
