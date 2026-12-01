@@ -51,3 +51,6 @@ PENDÊNCIAS
 PRÓXIMO PASSO EXATO
 
 Não declare conclusão sem evidência. Diferencie PASS, FAIL, NOT_RUN e INCONCLUSIVE. Não publique, faça deploy, altere produção, instale dependência global ou modifique permissões externas sem autorização específica.
+
+
+Preparação incremental: leia politicas/CONTEXTO_HARNESS_24H.md uma vez por revisão. Recupere pacote válido da tarefa; ao concluir, registre delta, evidência, limites restantes e próximo nó na fila existente. Preparar não ativa runtime 24h.

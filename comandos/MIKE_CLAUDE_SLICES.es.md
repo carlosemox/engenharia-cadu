@@ -8,3 +8,6 @@ Ejecuta diagnóstico Untangle **selectivo y de lectura**: vínculos ocultos/inne
 **Prohibido ejecutar P13 sin aprobación específica.** Después del aislamiento autorizado aplicar Harness/Loop/Graph (máximo tres ciclos), pruebas no destructivas, revisión y checkpoints. Sin eliminar tests, merge, deploy, nuevos gastos ni permisos automáticamente. Entregar evidencias, costes observados, riesgos, bloqueos y siguiente nodo.
 
 Primera entrega: RX estructural, DAG, modelos/costes, adopción por repositorio y bloqueos. Português: [PT](MIKE_CLAUDE_SLICES.md) · English: [EN](MIKE_CLAUDE_SLICES.en.md).
+
+
+Preparación incremental: lea politicas/CONTEXTO_HARNESS_24H.es.md una vez por revisión. Recupere un paquete válido; al terminar registre delta, evidencia, límites restantes y próximo nodo en la cola existente. Preparar no activa un runtime de 24 horas.

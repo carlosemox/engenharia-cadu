@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'"><title>Context and a 24-hour harness | Engenharia Cadu</title><link rel="stylesheet" href="../assets/factory.css"></head><body><main data-source-sha256="771649bdce2fef9e06bddc5ccdd7aa56da17764799cf14e032390fbc0ee6b692"><nav class="topbar"><a href="../index.html">Home</a><span><a href="index.html">PT</a> · <a href="index.en.html">EN</a> · <a href="index.es.html">ES</a></span></nav><h1>Context and a 24-hour harness</h1><h2>Per-task context and continuous harness preparation</h2>
+<p>Version 3.2.0 · 2026-12-01 · <a href="https://github.com/carlosemox/engenharia-cadu/blob/main/politicas/CONTEXTO_HARNESS_24H.md">Português</a> · <a href="https://github.com/carlosemox/engenharia-cadu/blob/main/politicas/CONTEXTO_HARNESS_24H.es.md">Español</a></p>
+<p>Apply to every command. Reduce rediscovery, repetition and errors per accepted delivery. Every stage prepares the project for the next execution. An authorized 24-hour duration is a ceiling, not a requirement to stay busy or a guarantee of perfection. Preparing context does not start or demonstrate a persistent service.</p>
+<h2>One workflow</h2>
+<p><code>RECOVER → SELECT → CONTRACT → EXECUTE → VERIFY → RECORD DELTA → NEXT NODE</code></p>
+<ol>
+<li>Recover intent, existing authorization, index, state and queue. Confirm the observed host: native Windows, WSL, container or remote. Reuse valid decisions; ask only for missing information that changes the action. A new session does not require rediscovering the entire project.</li>
+<li>Select an eligible task by dependencies and acceptance criteria. Pin the method SHA, relevant sources, writable resources and limits. An isolated request remains isolated. Analysis, interviews and research prepare the harness without starting code execution.</li>
+<li>Give the executor a small packet: objective, requirement, acceptance, authority, state, relevant decisions and references. Libraries, full logs and history remain recoverable outside initial context.</li>
+<li>Execute, observe and verify the smallest useful increment. Fix evidence-supported causes; label uncertain hypotheses. A model result is not acceptance. Apply review proportionate to risk.</li>
+<li>Record only the delta, evidence, observed consumption and next task in the canonical queue. Update documents affected by the work. Continue eligible authorized work without another pasted command; blockers stop dependents. Completion of scope ends the mission.</li>
+</ol>
+<h2>Documentation with one responsible source</h2>
+<table>
+<thead>
+<tr>
+<th>Role</th>
+<th>Content and recovery</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Short index / AGENTS</td>
+<td>Locations of profile, requirements, architecture, tasks, decisions and evidence; working commands.</td>
+</tr>
+<tr>
+<td>Product</td>
+<td>Brief, PRD, journeys and acceptance IDs; retrieve task-specific requirements.</td>
+</tr>
+<tr>
+<td>Architecture</td>
+<td>Relevant TRD, contracts, boundaries and ADRs; inspect callers and shared effects.</td>
+</tr>
+<tr>
+<td>State</td>
+<td>Current outcome, HEAD, local changes, blockers and next action; no transcript.</td>
+</tr>
+<tr>
+<td>Task and authority</td>
+<td>Verifiable objective, files/resources, dependencies, allowed operations, owner, limits and review.</td>
+</tr>
+<tr>
+<td>Checkpoint</td>
+<td>Delta, evidence, resources, uncertain external effects and remaining limits.</td>
+</tr>
+<tr>
+<td>Evidence / learning</td>
+<td>Full private logs; summary with command, outcome, version and reference. Candidate lessons require evidence, scope and invalidation conditions.</td>
+</tr>
+</tbody>
+</table>
+<p>Map existing equivalent documents. One source can serve multiple roles; do not duplicate PRD, state, database or queue. <a href="https://github.com/carlosemox/engenharia-cadu/blob/main/orquestracao/harness-stages.json">harness-stages.json</a> specifies each P00–P30 handoff; it is not another queue or a requirement to run every stage sequentially.</p>
+<h2>Context and efficiency</h2>
+<ul>
+<li>Stable layer: method instructions/revision, read once while valid in the session. Project layer: index and current decisions. Dynamic layer: task and delta. Details: excerpts/files on demand. Every new worker receives sufficient instructions; shared memory/cache is not assumed.</li>
+<li>Search names, symbols and references before reading entire files. Inspect consumers/contracts as risk requires. Prefer canonical sources and current evidence; reconcile material conflicts.</li>
+<li>The preparer starts with an adjustable <strong>24,000-byte</strong> target. Bytes are not billed tokens; the cap covers the generated packet, not the entire model context. Overflow requires a smaller task, selected ranges or a justified larger cap. Never silently truncate requirements, errors or acceptance criteria.</li>
+<li>Reuse requires source hashes, HEAD, Git status and decision validity. Snapshots cover selected files and Git status, not the entire checkout, database or service. Changes to selected content invalidate a packet even without a commit.</li>
+<li>Concise reports link full logs. Scripts perform search, parsing, checks and waiting without LLM calls for polling. An empty queue waits for events or bounded backoff; no AI call just to announce idle state.</li>
+<li>Measure input/output/cache/cost using client semantics, including review, failures, preparation and recovery. Missing = null/NOT_OBSERVED. P24 compares baseline/candidate with the same acceptance criteria. Fewer bytes demonstrate a smaller packet, not monetary savings.</li>
+</ul>
+<h2>Deterministic preparer</h2>
+<p><code>scripts/prepare_harness.py</code> requires Python 3.10+ and Git. It does not execute project commands, call models, install hooks, schedule tasks or create a queue. Review the script at the pinned method revision. Adapt <a href="https://github.com/carlosemox/engenharia-cadu/blob/main/templates/HARNESS_CONTEXT.example.json">HARNESS_CONTEXT.example.json</a> to observed project paths; its placeholder SHA keeps the example inactive. Limits are proposed settings requiring mission validation.</p>
+<p>Before querying Git status, the preparer rejects effective <code>filter.*.clean</code> and <code>filter.*.process</code> configuration because status can execute filters. Do not remove project configuration to bypass the block; use an isolated, reviewed copy. The host and checkout must remain stable during reading.</p>
+<pre><code class="language-text">python scripts/prepare_harness.py --project &quot;ACTUAL_PROJECT_ROOT&quot; --config &quot;docs/harness-context.json&quot; --check
+python scripts/prepare_harness.py --project &quot;ACTUAL_PROJECT_ROOT&quot; --config &quot;docs/harness-context.json&quot; --out &quot;NEW_PRIVATE_DIRECTORY_OUTSIDE_PROJECT&quot;
+python scripts/prepare_harness.py --project &quot;ACTUAL_PROJECT_ROOT&quot; --config &quot;docs/harness-context.json&quot; --verify &quot;PRIVATE_PACKET_DIRECTORY&quot;
+</code></pre>
+<p>Run from the method checkout. <code>--check</code> reads and prints metadata; <code>--out</code> writes a new directory outside the project; <code>--verify</code> compares packet/current sources without writing. Outputs: <code>context.md</code>, <code>snapshot.json</code>, <code>preflight.json</code>. Existing files are never overwritten. The private parent directory must exist. Protect Windows ACLs; Unix permissions do not replace ACLs or encryption.</p>
+<p>Select explicit UTF-8 files with <code>roles</code>, <code>delivery: inline|reference</code> and optional <code>lines: [start,end]</code>. Index, state, task, authority and relevant decisions must be inline; one file may serve multiple roles. If no prior decision exists, record that in the document. References retain whole-file hashes. Absolute paths, traversal, symlinks, common credential files and known secret patterns are rejected. Filtering is partial: the coordinator must review the packet and keep private project data private. Never publish customer packets in this central repository.</p>
+<p>Errors or changes during reading block generation. A hash is neither a signature nor a lock: use an isolated snapshot or a window without writers while building, verifying and delivering. The runner must enforce actual exclusion. Regenerate into a new directory after an authorized change. The consumer receives the validated packet and stage procedure at the pinned revision, not the whole library.</p>
+<h2>24-hour readiness</h2>
+<p>Reports always retain <code>runtime_status=NOT_VERIFIED</code> and <code>execution_status=NOT_STARTED</code>: this preparer neither queries nor starts external runners. Receipts can be <code>REFERENCED</code> or <code>MISSING</code>; a file's presence does not prove truthful or current content.</p>
+<p>Before P17 activates a mission, its controller verifies current evidence for the same host, version, project and profile:</p>
+<table>
+<thead>
+<tr>
+<th>Control</th>
+<th>Required evidence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Host and adapter/auth</td>
+<td>Persistence, authenticated client availability and noninteractive execution/recovery; already authorized access mode, no secret in the packet.</td>
+</tr>
+<tr>
+<td>Isolation</td>
+<td>Bounded workspace/permissions; separate shared resources, data and production.</td>
+</tr>
+<tr>
+<td>Queue/ownership</td>
+<td>One existing queue, atomic claims, lease/heartbeat and fencing or demonstrated termination of the prior writer.</td>
+</tr>
+<tr>
+<td>Stop and recovery</td>
+<td>Effective pause before new effects; crash/restart recovers state and deadline without duplicate work.</td>
+</tr>
+<tr>
+<td>Budget</td>
+<td>Absolute deadline and enforced task/attempt/consumption limits. Paid API requires an applicable financial ceiling; duration is not a cost cap.</td>
+</tr>
+<tr>
+<td>Review</td>
+<td>Acceptance and candidate evidence; risk-appropriate reviewer; executor cannot redefine approval.</td>
+</tr>
+<tr>
+<td>External effects</td>
+<td>Intent record, ID/idempotency and reconciliation of uncertain outcomes before retry.</td>
+</tr>
+<tr>
+<td>Backup</td>
+<td>Relevant coverage and restoration; a checkpoint is not a database/secrets backup.</td>
+</tr>
+</tbody>
+</table>
+<p>Proposed first-profile defaults: one writer, run up to 86,400 seconds, task up to 1,800 seconds, checkpoint within 300 seconds, at most three attempts and a block after two without progress. These conservative limits are adjustable within the contract; the preparer only checks consistency and the runner must enforce them. Recovery neither extends deadlines nor replenishes budgets. Repeated failure requires a new hypothesis or a blocker, not an infinite loop.</p>
+<p>Reuse the observed MIKE supervisor/existing runner. Do not start a second scheduler, copy a LaunchAgent to Windows or create a parallel executor. Existing authorization remains valid within scope; do not request ritual approvals again. Missing credentials, payment or material decisions require specific intervention. Application/VPS adoption must happen in their own environment; a central-repository change does not demonstrate rollout.</p>
+<h2>Checkpoint and acceptance</h2>
+<p>Use <a href="https://github.com/carlosemox/engenharia-cadu/blob/main/templates/HARNESS_CHECKPOINT.md">HARNESS_CHECKPOINT.md</a> as a field map, preserving an equivalent project format: identity/revision, objective/acceptance, delta, packet hash/sources, evidence, owners/resources, external effects, original deadline/remaining budgets, next action, stop state and observed consumption. Persist atomically at verified deliveries, before external effects and executor changes. The runner enforces the checkpoint interval. Preserve the previous valid checkpoint until replacement succeeds.</p>
+<p>Preparation acceptance: sufficient traceable sources, intact bounded packet, defined next nodes/records, explicit runtime gaps and proportionate checks. Execution quality also depends on product acceptance and project tests/review. This policy does not guarantee perfect results or an observed 24-hour run.</p>
+<p><a href="https://github.com/carlosemox/engenharia-cadu/blob/main/politicas/CONTRATO_COMUM.md">Common contract</a> · <a href="https://github.com/carlosemox/engenharia-cadu/blob/main/politicas/CONTEXTO_E_MEMORIA.md">Context</a> · <a href="https://github.com/carlosemox/engenharia-cadu/blob/main/politicas/ECONOMIA_ASTRA.md">Efficiency</a> · <a href="https://github.com/carlosemox/engenharia-cadu/blob/main/p/P17.md">P17</a> · <a href="https://github.com/carlosemox/engenharia-cadu/blob/main/p/P18.md">P18</a> · <a href="https://github.com/carlosemox/engenharia-cadu/blob/main/i18n/P30.en.md">P30</a></p>
+<h2>Prepare context and a 24-hour harness</h2>
+<p>3.2.0 · 2026-12-01 · <a href="https://github.com/carlosemox/engenharia-cadu/blob/main/comandos/PREPARAR_HARNESS.md">Português</a> · <a href="https://github.com/carlosemox/engenharia-cadu/blob/main/comandos/PREPARAR_HARNESS.es.md">Español</a></p>
+<p>Paste into the agent conversation for the identified project. Preparation requires actual runner controls before activation.</p>
+<h2>Full command</h2>
+<pre><code class="language-text">CADU — PREPARE CONTEXT AND A 24-HOUR HARNESS
+Recover the intent, objective and existing authorization for the open project. Pin the Engenharia Cadu revision. Read politicas/CONTRATO_COMUM.md and politicas/CONTEXTO_HARNESS_24H.en.md once at that revision.
+
+1. Check root, remote, HEAD, local changes and observed host. Reuse known Windows, WSL or VPS context; confirm only gaps. Inventory the existing queue, supervisor and records before proposing new files.
+2. Map index, brief/PRD, TRD/contracts, decisions, task/acceptance, authority, state and evidence. Preserve equivalents. Reconcile material conflicts; record unknowns. Do not load the whole archive or create a second queue.
+3. Select one eligible task and its next verifiable outcome. Build a relevant source manifest with roles, hashes and ranges; keep details on demand. Adapt the inactive templates/HARNESS_CONTEXT.example.json to the project and actual SHA. The initial 24,000-byte target is adjustable and does not measure billed tokens.
+4. When the reviewed script is available and preparation authorized, use scripts/prepare_harness.py --check, then --out into a new private directory outside the project; --verify before handing off the packet. Do not overwrite sources or publish private data. Without the script, record an adoption task; do not claim packet validation.
+5. Apply the stage contribution in orquestracao/harness-stages.json. Leave delta, evidence, remaining limits and next action in canonical records. Documentation follows every command without repeating history. Preserve deadlines and attempts on recovery.
+6. Locate current evidence for host, adapter/auth, isolation, queue/lease/fencing, stop, recovery, enforced budget, review, external effects and backup. The preparer confirms only references and integrity; it neither certifies receipts nor activates the runner.
+7. Reuse the existing controller. Authorized activation follows P17 and real trials. A mission may last up to its approved 24-hour ceiling and ends earlier when scope is complete. Wait for events or deterministic backoff when no task is ready; do not call AI for polling or invent backlog.
+8. Deliver source map, packet/validation, prepared stage contributions, concrete runner gaps and next authorized node. Missing metrics remain null/NOT_OBSERVED. Do not promise perfection, percentage savings or 24-hour execution without measurement/evidence.
+</code></pre>
+<p><a href="https://github.com/carlosemox/engenharia-cadu/blob/main/politicas/CONTEXTO_HARNESS_24H.en.md">Full policy</a> · <a href="https://github.com/carlosemox/engenharia-cadu/blob/main/scripts/prepare_harness.py">Script</a> · <a href="https://github.com/carlosemox/engenharia-cadu/blob/main/templates/HARNESS_CHECKPOINT.md">Checkpoint fields</a></p>
+</main></body></html>

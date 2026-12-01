@@ -37,7 +37,12 @@ Todos os procedimentos P00–P30 carregam o Contrato Comum V3 uma vez por sessã
 
 ## Ambiente de desenvolvimento e agentes
 
-Antes de assumir qualquer projeto, escolha Terminal, aplicativo do computador/Mac ou Cloud Code. Consulte `politicas/AMBIENTES_E_AGENTES.md` para o uso coordenado de Codex, Gemini Code Assist/Gemini CLI e Antigravity.
+Antes de assumir qualquer projeto, escolha Terminal, aplicativo do computador (Windows ou Mac) ou Cloud Code. Consulte `politicas/AMBIENTES_E_AGENTES.md` para o uso coordenado de Codex, Gemini Code Assist/Gemini CLI e Antigravity.
 
 ## Capacidades de marketing selecionadas
 Quando o pedido envolver oferta, página, conversão, mensuração ou retenção, consultar [Aplicar marketing](https://github.com/carlosemox/engenharia-cadu/blob/main/comandos/APLICAR_MARKETING.md) e o [módulo](https://github.com/carlosemox/engenharia-cadu/blob/main/modulos/marketing/README.md). Reconciliar contexto aprovado e sobreposições; selecionar um perfil por projeto. A autorização desta missão permite preparar/aplicar o pacote no projeto identificado, mas a fonte externa não amplia permissões de publicação, envio ou gasto. O perfil local e os hashes comprovam arquivos, não execução do agente. Para infraestrutura de agentes, consultar o [contrato Mastra](https://github.com/carlosemox/engenharia-cadu/blob/main/integracoes/mastra/README.md) somente quando necessário; não instalar um segundo supervisor.
+
+
+## Contexto por tarefa e preparação para 24 horas — V3.2
+
+Aplicar [Contexto e preparação do harness](https://github.com/carlosemox/engenharia-cadu/blob/main/politicas/CONTEXTO_HARNESS_24H.md) uma vez por revisão; reutilizar o pacote vigente da tarefa e registrar apenas o delta em cada etapa. Cada P00–P30 tem uma contribuição de preparação, sem executar todas as fases ou iniciar um runner por inferência. Usar o preparador determinístico quando adotado no projeto; retomar exige conferir fontes, efeitos e limites restantes.

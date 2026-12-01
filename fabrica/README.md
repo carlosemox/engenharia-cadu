@@ -42,3 +42,10 @@ Modo `operar-supervisor`: [PT](../comandos/OPERAR_SUPERVISOR.md), [EN](../comand
 
 
 Regularizar projetos: [PT](../comandos/REGULARIZAR_PROJETO.md), [EN](../comandos/REGULARIZAR_PROJETO.en.md), [ES](../comandos/REGULARIZAR_PROJETO.es.md). Biblioteca: [agentes e skills](../docs/biblioteca/index.html).
+
+
+## Contexto e preparação do harness — 3.2.0
+
+[Comando de preparação](../comandos/PREPARAR_HARNESS.md) · [Política PT/EN/ES](../politicas/CONTEXTO_HARNESS_24H.md) · [Contribuição de cada etapa](../orquestracao/harness-stages.json) · [Preparador determinístico](../scripts/prepare_harness.py).
+
+A fábrica inclui `preparar-harness`; cada comando mantém fontes, delta e próximo nó. A preparação usa a fila existente e precede a ativação comprovada no host real.

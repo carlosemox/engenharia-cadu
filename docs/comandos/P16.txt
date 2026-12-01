@@ -32,5 +32,8 @@ Informe PREPARADA_AGUARDANDO_GO, PUBLICADA_VERIFICADA, PARCIAL, ABORTADA ou RECU
 ECONOMIA ESPECÍFICA
 Use artefatos imutáveis já verificados quando possível; não refaça build e pesquisa sem motivo. A economia não pode remover checks de migração, integridade, autorização ou recuperação. Evite texto repetitivo: mantenha fatos no runbook e resumo focado em decisões e estado.
 
+PREPARAÇÃO INCREMENTAL DO HARNESS — V3.2
+Registrar alçada, release, efeitos externos e recuperação do candidato. Reutilize registros existentes; entregue delta, fontes válidas e próxima ação conforme CONTEXTO_HARNESS_24H, carregada pelo contrato comum. Preparação não ativa execução 24h.
+
 ENCERRAMENTO DA ETAPA
 Entregue o resultado útil desta fase e um resumo com: situação (CONCLUIDO_NO_ESCOPO / PARCIAL / BLOQUEADO / AGUARDANDO_DECISAO); artefatos ou alterações; verificações realmente executadas e sua versão/ambiente; limites e pendências; próxima ação coberta pela autorização. Use NOT_RUN para teste não realizado. Registre tokens/custo somente quando observáveis; não converta estimativa em medição. Não repita o histórico inteiro e não prometa trabalho futuro ou em segundo plano sem processo real verificável. Quando a fase exigir entrevista, faça a pergunta pertinente em vez de encerrar prematuramente.

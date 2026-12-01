@@ -12,3 +12,5 @@ Stop when finished and save a sanitized receipt/checkpoint, never live DB or tok
 Lessons remain PROPOSED until review. Code writes, campaigns, databases, networking,
 production and unattended 24-hour operation are outside this audit command.
 Return actual state, tasks, evidence, review, blockers and next action.
+
+Incremental preparation: read politicas/CONTEXTO_HARNESS_24H.en.md once per revision. Recover a valid task packet; at completion record the delta, evidence, remaining limits and next node in the existing queue. Preparation does not activate a 24-hour runtime.

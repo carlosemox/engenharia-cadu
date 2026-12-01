@@ -14,3 +14,8 @@ Menor etapa para retomar; entradas/dependências; autorização existente; decis
 
 ## Validade
 Como conferir estado real; quais mudanças invalidam cada evidência; qual registro canônico substituirá este handoff quando concluído. Handoff não é ordem de reset nem prova de que um processo continua vivo.
+
+
+## Continuidade econômica — V3.2
+
+Referenciar pacote da tarefa, hash/revisão e invalidação; contribuição da fase em `orquestracao/harness-stages.json`; prazo absoluto e consumo restante; checkpoint incremental e próxima ação elegível. Reutilizar a fila e documentos existentes. [Campos de checkpoint](HARNESS_CHECKPOINT.md) e [configuração inativa](HARNESS_CONTEXT.example.json).

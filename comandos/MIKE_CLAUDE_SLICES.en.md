@@ -8,3 +8,6 @@ Perform a **selective read-only Untangle diagnosis**: hidden and needless links,
 **No P13 implementation without specific approval.** After authorized real isolation, run bounded Harness/Loop/Graph (at most three cycles per node), non-destructive tests, independent review and checkpoints. Never remove tests or automatically merge, deploy, incur expenses or change permissions. Return real evidence, observed costs, risks, blockers and next node.
 
 First output: structural RX, slice DAG, model/cost routing and per-repository adoption plan. Português: [PT](MIKE_CLAUDE_SLICES.md) · Español: [ES](MIKE_CLAUDE_SLICES.es.md).
+
+
+Incremental preparation: read politicas/CONTEXTO_HARNESS_24H.en.md once per revision. Recover a valid task packet; at completion record the delta, evidence, remaining limits and next node in the existing queue. Preparation does not activate a 24-hour runtime.

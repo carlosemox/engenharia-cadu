@@ -27,3 +27,5 @@ Reutilize o perfil, decisões, backlog e checkpoint do projeto. Se faltarem, cri
 
 SAÍDA
 Retrato reconciliado, plano por lotes, alterações efetivamente realizadas, verificações e limitações, segurança por achado, checkpoint e próximo passo. Informe NOT_RUN para verificações não executadas. Nunca declare economia de tokens sem medições comparáveis.
+
+Preparação incremental: leia politicas/CONTEXTO_HARNESS_24H.md uma vez por revisão. Recupere pacote válido da tarefa; ao concluir, registre delta, evidência, limites restantes e próximo nó na fila existente. Preparar não ativa runtime 24h.

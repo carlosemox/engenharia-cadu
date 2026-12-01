@@ -16,4 +16,6 @@ Al finalizar, detener y guardar recibo sanitizado/checkpoint, nunca DB o tokens.
 Lecciones permanecen PROPOSED hasta revisión. Escritura de código, campañas, bases
 de datos, red, producción y operación 24 horas quedan fuera de este comando.
 Devolver estado real, tareas, evidencia, revisión, bloqueos y siguiente acción.
+
+Preparación incremental: lea politicas/CONTEXTO_HARNESS_24H.es.md una vez por revisión. Recupere un paquete válido; al terminar registre delta, evidencia, límites restantes y próximo nodo en la cola existente. Preparar no activa un runtime de 24 horas.
 ```

@@ -82,3 +82,10 @@ A entrada universal é [comando.md](comando.md). A [fábrica](fabrica/README.md)
 
 ## 11. Rotina seletiva de código e slices (17/11/2026)
 Para projetos novos ou em andamento, classificar antes de implementar se a mudança cabe em um slice vertical independente e se precisa de diagnóstico Untangle seletivo. Consultar [protocolo governado](politicas/UNTANGLE_CLAUDE_SLICES.md). A estrutura MIKE → coordenador técnico → trabalhadores Codex/Claude Code mantém um único dono por arquivo, testes antes de integrar, revisão independente e custo por slice aceito. Não iniciar agentes paralelos ou varreduras complexas quando um worker direto resolve; não equiparar política a implantação em cada repositório.
+
+
+## Contexto e preparação do harness — 3.2.0
+
+[Comando de preparação](comandos/PREPARAR_HARNESS.md) · [Política PT/EN/ES](politicas/CONTEXTO_HARNESS_24H.md) · [Contribuição de cada etapa](orquestracao/harness-stages.json) · [Preparador determinístico](scripts/prepare_harness.py).
+
+A fábrica inclui `preparar-harness`; cada comando mantém fontes, delta e próximo nó. A preparação usa a fila existente e precede a ativação comprovada no host real.

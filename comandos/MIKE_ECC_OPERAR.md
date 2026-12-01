@@ -14,3 +14,6 @@ A versão ECC instalada é uma biblioteca opcional de especialistas, não outro 
 - Jamais interpretar P06 (arquitetura) como permissão de implementação; P13 precisa de autorização própria. P14 e release gate são distintos.
 - Manter deny by default, menor privilégio, evidência de isolamento e rollback. Não fazer merge/deploy/publicação/alteração de credenciais ou gasto novo sem autorização.
 - Entregar mapa de arquitetura, DAG de slices, status, modelos efetivamente disponíveis, provas de testes e próximo nó.
+
+
+Preparação incremental: leia politicas/CONTEXTO_HARNESS_24H.md uma vez por revisão. Recupere pacote válido da tarefa; ao concluir, registre delta, evidência, limites restantes e próximo nó na fila existente. Preparar não ativa runtime 24h.

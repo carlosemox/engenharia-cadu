@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "project_id": "replace-project",
+  "task_id": "replace-task",
+  "stage": "P13",
+  "language": "pt",
+  "method_revision": "REPLACE_WITH_REVIEWED_40_CHARACTER_COMMIT_SHA",
+  "context_budget_bytes": 24000,
+  "limits": {
+    "run_seconds": 86400,
+    "task_seconds": 1800,
+    "checkpoint_seconds": 300,
+    "attempts": 3,
+    "no_progress_attempts": 2,
+    "workers": 1
+  },
+  "sources": [
+    {"id": "map", "path": "AGENTS.md", "roles": ["index"], "delivery": "inline"},
+    {"id": "state", "path": "docs/STATE.md", "roles": ["state"], "delivery": "inline"},
+    {"id": "task", "path": "docs/TASK.md", "roles": ["task", "authority"], "delivery": "inline"},
+    {"id": "decisions", "path": "docs/DECISIONS.md", "roles": ["decisions"], "delivery": "inline"}
+  ],
+  "runtime_evidence": {}
+}

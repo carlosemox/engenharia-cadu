@@ -18,4 +18,6 @@ Antes de mover arquivos, apresente o mapa origem→destino e revise imports, rot
 Organize cada lote com dono único por recurso, tarefa rastreável, dependências, teste focal, revisão conforme risco e próximo passo. Não declare segurança integral: reporte cobertura, achados abertos, correções verificadas e riscos residuais. Alçada de produção, gasto, acesso e operações destrutivas continua específica.
 
 Conclua os lotes já autorizados, atualize somente os registros afetados e siga a próxima tarefa elegível. Entregue antes/depois com evidências, o que foi preservado, o que mudou, verificações realmente executadas, pendências e checkpoint reutilizável em nova conversa.
+
+Preparação incremental: leia politicas/CONTEXTO_HARNESS_24H.md uma vez por revisão. Recupere pacote válido da tarefa; ao concluir, registre delta, evidência, limites restantes e próximo nó na fila existente. Preparar não ativa runtime 24h.
 ```

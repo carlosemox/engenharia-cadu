@@ -8,3 +8,6 @@ Faça um Raio-X Untangle **read-only e seletivo**: links ocultos, links desneces
 **Não execute a implementação P13 sem aprovação específica.** Após autorização e isolamento real, atribua um slice a cada worker, aplique Harness/Loop/Graph (até três ciclos por nó), execute testes não destrutivos, revisão independente e checkpoints. Sem remover testes, fazer merge, deploy, produzir custos ou alterar permissões automaticamente. Relate evidências verificáveis, custos observados, falhas, riscos e próximo nó.
 
 Primeira saída: RX + DAG de slices + roteamento de modelos/custos + plano de adoção por repositório + bloqueios. English: [EN](MIKE_CLAUDE_SLICES.en.md) · Español: [ES](MIKE_CLAUDE_SLICES.es.md).
+
+
+Preparação incremental: leia politicas/CONTEXTO_HARNESS_24H.md uma vez por revisão. Recupere pacote válido da tarefa; ao concluir, registre delta, evidência, limites restantes e próximo nó na fila existente. Preparar não ativa runtime 24h.

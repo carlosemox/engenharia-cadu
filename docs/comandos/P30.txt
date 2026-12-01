@@ -1,5 +1,9 @@
 # P30 — Harness, Loop e Graph Engineering no Astra 6
 
+CONTRATO COMUM — V3
+Read https://raw.githubusercontent.com/carlosemox/engenharia-cadu/main/politicas/CONTRATO_COMUM.md uma vez nesta sessão e revisão.
+Aplique Harness, Loop e Graph: contexto progressivo, ciclos limitados, dependências explícitas, verificação e checkpoint. Preserve a alçada do projeto e carregue somente as fontes pertinentes.
+
 ## Finalidade
 
 Executar tarefas longas de desenvolvimento com contexto controlado, ciclos de verificação limitados, dependências explícitas, atualização contínua do projeto e menor consumo total por entrega aceita.
@@ -118,3 +122,9 @@ A tarefa só termina quando houver:
 `tokens totais + chamadas de ferramentas + retrabalho + intervenção humana` por entrega aceita.
 
 Uma redução de texto ou log não é apresentada como economia real sem medição do ciclo completo.
+
+
+Preparar fontes da tarefa com templates/HARNESS_CONTEXT.example.json e scripts/prepare_harness.py (--check, --out, --verify), quando adotados e autorizados. Consultar politicas/CONTEXTO_HARNESS_24H.md uma vez por revisão para documentos, limites e evidências de ativação; o preparador não cria executor ou fila.
+
+PREPARAÇÃO INCREMENTAL DO HARNESS — V3.2
+Consolidar pacote por tarefa e checklist de prontidão sem ativar runtime por inferência. Reutilize registros existentes; entregue delta, fontes válidas e próxima ação conforme CONTEXTO_HARNESS_24H, carregada pelo contrato comum. Preparação não ativa execução 24h.

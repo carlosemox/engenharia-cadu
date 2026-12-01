@@ -281,6 +281,14 @@ Ten primary skills and one supporting reference, with provenance, licenses and h
 
 [Marketing](../modulos/marketing/README.en.md) · [Mastra](../integracoes/mastra/README.en.md) · [Web](https://carlosemox.github.io/engenharia-cadu/capacidades/index.en.html)
 
+### Per-task context and continuous preparation — 3.2.0
+
+2026-12-01
+
+Every command prepares continuity: selected sources, a verifiable packet, a delta and the next node in the existing queue. The preparer reduces repeated reading without truncating criteria; 24-hour activation depends on controls and evidence on the actual host.
+
+[Prepare a project](../comandos/PREPARAR_HARNESS.en.md) · [Full guide](https://carlosemox.github.io/engenharia-cadu/harness-guide/index.en.html)
+
 <!-- section:evolucao -->
 ## 13 / Build a foundation that can evolve
 

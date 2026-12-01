@@ -19,7 +19,7 @@ CADU: [meu pedido]. O alvo é o projeto aberto. Use também os estudos que anexe
 
 ## Ambiente e agentes
 
-Antes de iniciar, pergunte: `Terminal`, `aplicativo do computador/Mac` ou `Cloud Code`? Registre a escolha. Use `politicas/AMBIENTES_E_AGENTES.md` para rotear Codex, Gemini e Antigravity. Não permita escrita concorrente na mesma branch.
+Antes de iniciar, pergunte: `Terminal`, `aplicativo do computador (Windows ou Mac)` ou `Cloud Code`? Registre a escolha. Use `politicas/AMBIENTES_E_AGENTES.md` para rotear Codex, Gemini e Antigravity. Não permita escrita concorrente na mesma branch.
 
 ## Estado e resposta
 
@@ -40,3 +40,8 @@ Pedidos MIKE/Untangle/Claude Code/slices: usar [política multilíngue](politica
 
 ## ECC — operação governada (18/11/2026)
 Quando o pedido envolver MIKE, ECC, segurança transversal, Claude Code ou desenvolvimento por slices, usar [MIKE_ECC_OPERAR](comandos/MIKE_ECC_OPERAR.md) e [política ECC PT/EN/ES](politicas/ECC_INTEGRACAO_OPERACIONAL.md). O ECC é plugin separado e pode já estar instalado; não duplicar. A análise de agentes/skills é catálogo, não instalação. Habilite agentes e skills sob demanda, não todos simultaneamente. P06 arquitetura e P13 implementação possuem alçadas distintas. Comandos globais CADU no Claude Code usam links não destrutivos criados por scripts/install_claude_cadu.py; não modificam configurações existentes.
+
+
+## Contexto por tarefa e preparação para 24 horas — V3.2
+
+Aplicar [Contexto e preparação do harness](politicas/CONTEXTO_HARNESS_24H.md) uma vez por revisão; reutilizar o pacote vigente da tarefa e registrar apenas o delta em cada etapa. Cada P00–P30 tem uma contribuição de preparação, sem executar todas as fases ou iniciar um runner por inferência. Usar o preparador determinístico quando adotado no projeto; retomar exige conferir fontes, efeitos e limites restantes.

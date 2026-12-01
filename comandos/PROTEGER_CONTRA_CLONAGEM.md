@@ -28,3 +28,6 @@ Entregue:
 - checkpoint e próximo passo.
 
 Resultado sem evidência deve ser marcado como NOT_VERIFIED.
+
+
+Preparação incremental: leia politicas/CONTEXTO_HARNESS_24H.md uma vez por revisão. Recupere pacote válido da tarefa; ao concluir, registre delta, evidência, limites restantes e próximo nó na fila existente. Preparar não ativa runtime 24h.

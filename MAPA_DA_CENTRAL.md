@@ -36,3 +36,10 @@ Atualização das políticas existentes permanece no mesmo arquivo; o módulo no
 - [Comando único](comando.md) e [fábrica](fabrica/README.md).
 - [Assumir projeto](comandos/ASSUMIR_PROJETO.md) e [reestruturar](comandos/REESTRUTURAR_PROJETO.md).
 - [Memória](politicas/CONTEXTO_E_MEMORIA.md), [índice de contexto](templates/INDICE_CONTEXTO.md) e [case](avaliacoes/CASE_EFICIENCIA.md).
+
+
+## Contexto e preparação do harness — 3.2.0
+
+[Comando de preparação](comandos/PREPARAR_HARNESS.md) · [Política PT/EN/ES](politicas/CONTEXTO_HARNESS_24H.md) · [Contribuição de cada etapa](orquestracao/harness-stages.json) · [Preparador determinístico](scripts/prepare_harness.py).
+
+A fábrica inclui `preparar-harness`; cada comando mantém fontes, delta e próximo nó. A preparação usa a fila existente e precede a ativação comprovada no host real.

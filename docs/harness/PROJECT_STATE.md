@@ -1,3 +1,11 @@
+## Checkpoint editorial — 2026-12-01 — v3.2.0
+
+Objetivo: contexto enxuto, continuidade verificável e preparação incremental para harness de até 24 horas nos 31 procedimentos P00–P30. Base Git: `8d8ad0787f2b25ef0436f42963c661630d26e246`. Candidato: `codex/contexto-harness-20261201`.
+
+Ambiente observado desta edição: workspace Linux hospedado; a estação declarada do usuário continua Windows. Nenhum runner Windows/VPS foi inspecionado ou ativado nesta edição. Estados operacionais abaixo são históricos e não comprovam disponibilidade atual. Ferramenta nova: `scripts/prepare_harness.py`; política e comando equivalentes PT/EN/ES; um projeto deve preservar sua fila e controlador existentes.
+
+Validação local e limites: [recibo da preparação de contexto](evidence/CONTEXT-PREPARATION-20261201.md). O preparador informa runtime `NOT_VERIFIED` e execução `NOT_STARTED`; economia real de tokens depende de medição no projeto. O estado de publicação deve ser conferido pelo commit/PR remoto correspondente, não inferido deste checkpoint pré-publicação.
+
 ## Atualização de contexto — 2026-11-28
 
 Cadu informou que a estação de trabalho em uso agora é Windows. Isso substitui o Mac como estação atual do usuário, mas não comprova que o checkout desta central ou de qualquer produto esteja nessa máquina. P07 deve inventariar sistema, shell, caminhos, runtimes, branch e estado real do checkout antes de execução local. O ambiente desta atualização da central permanece CLOUD_CODE/Web; não houve instalação, migração de harness, ativação do Ollama ou habilitação de execução 24/7. Os checkpoints Mac/Ollama abaixo são históricos.
