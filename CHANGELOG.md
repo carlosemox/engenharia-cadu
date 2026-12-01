@@ -1,5 +1,9 @@
 ## Contexto por tarefa e preparação contínua 3.2.0 — 2026-12-01
 
+## 3.3.0 — 2026-12-01
+
+Trilha de homologação MIKE desde P01: nove marcos, doze ensaios, comando inicial e guia PT/EN/ES. Continuidade exige despacho real e certificado do perfil observado; sem ativação ou homologação de runtime nesta publicação.
+
 - P00–P30 deixam contribuição específica para continuidade; entradas e fábrica usam pacote por tarefa e checkpoint incremental.
 - Política e comando de preparação publicados em PT/EN/ES; preservação de fontes equivalentes, fila única, limites e autorização vigente.
 - Preparador determinístico com allowlist, ranges, orçamento em bytes, hashes, invalidação e verificação de pacotes privados; sem execução de tarefas ou ativação de runtime.

@@ -80,3 +80,7 @@ Para missões de desenvolvimento consultar politicas/ECC_INTEGRACAO_OPERACIONAL.
 ## Preparação contínua V3.2
 
 Aplicar `politicas/CONTEXTO_HARNESS_24H.md` uma vez por revisão. Cada fase atualiza só os registros afetados, o delta, a evidência e o próximo nó na fila existente. `scripts/prepare_harness.py` prepara/verifica contexto por allowlist e hashes; não executa tarefas nem comprova runtime 24h. Mapeamento P00–P30: `orquestracao/harness-stages.json`. Preservar fontes equivalentes e limites originais ao retomar. Evidência de scripts não substitui ensaio de host/runner.
+
+## MIKE V3.3 — entrada P01
+
+Para solicitação de homologação de autonomia do MIKE, aplicar `politicas/HOMOLOGACAO_MIKE.md` e `comandos/HOMOLOGAR_MIKE_P01.md`. A rota H01–H09 vincula fases, ensaios T01–T12 e critérios de certificação; não ativa runtime por publicação.

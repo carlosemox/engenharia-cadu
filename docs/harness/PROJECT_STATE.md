@@ -1,3 +1,11 @@
+## Checkpoint editorial — 2026-12-01 — trilha MIKE 3.3.0
+
+Solicitação: organizar a homologação do MIKE em autonomia harness, com entrada pelo P01 e continuidade das etapas sem nova colagem. Implementada a trilha H01–H09 e matriz T01–T12, em PT/EN/ES, com comando inicial, modelo de evidência e guia público. Base: `24f120c60c3f108242c7b4765d187312815db97a`.
+
+Validação da central: 227 testes Python PASS; teste JS da fábrica PASS em DOM simulado; validador PASS com 31 prompts, 74 páginas HTML e 2.947 links locais; diff --check PASS. As páginas e downloads foram regenerados das fontes. Ambiente editorial: workspace Linux hospedado. Nenhum runtime MIKE/Windows/VPS foi acessado ou ativado por esta edição. Estado dos ensaios T01–T12 do MIKE: NOT_RUN; homologação real: NOT_RUN. O comando publicado é uma entrada para execução no projeto com ferramentas e autorização correspondentes, não um serviço iniciado.
+
+Publicação remota e CI devem ser conferidas no PR/commit desta edição. Evidências anteriores abaixo não certificam disponibilidade atual.
+
 ## Checkpoint editorial — 2026-12-01 — v3.2.0
 
 Objetivo: contexto enxuto, continuidade verificável e preparação incremental para harness de até 24 horas nos 31 procedimentos P00–P30. Base Git: `8d8ad0787f2b25ef0436f42963c661630d26e246`. Candidato: `codex/contexto-harness-20261201`.

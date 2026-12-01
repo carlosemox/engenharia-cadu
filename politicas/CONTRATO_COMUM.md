@@ -74,3 +74,7 @@ No ambiente Claude Code, o ECC já habilitado é somente biblioteca de competên
 ## Contexto por tarefa e preparação para 24 horas — V3.2
 
 Aplicar [Contexto e preparação do harness](CONTEXTO_HARNESS_24H.md) uma vez por revisão; reutilizar o pacote vigente da tarefa e registrar apenas o delta em cada etapa. Cada P00–P30 tem uma contribuição de preparação, sem executar todas as fases ou iniciar um runner por inferência. Usar o preparador determinístico quando adotado no projeto; retomar exige conferir fontes, efeitos e limites restantes.
+
+## Homologação MIKE a partir do P01 — V3.3
+
+Quando solicitada autonomia do MIKE, seguir [H01–H09](HOMOLOGACAO_MIKE.md). P01 recupera a missão; aceites encaminham automaticamente as próximas etapas autorizadas. O controlador precisa despachar a próxima tarefa, não apenas gerar texto. Testes de prontidão, liberação de piloto e certificação 24h são estados distintos. Preservar fila/memória existentes e registrar evidência no host real.
