@@ -75,3 +75,8 @@ Nas novas missões e retomadas, o coordenador verifica se há acoplamentos que e
 
 ## ECC integrado ao MIKE — 18/11/2026
 Para missões de desenvolvimento consultar politicas/ECC_INTEGRACAO_OPERACIONAL.md, comandos/MIKE_ECC_OPERAR.md e as skills cadu-mike / cadu-ecc-seguranca / cadu-ecc-fluxo. Não duplicar o plugin ECC instalado nem seus hooks. Usar scripts/install_claude_cadu.py em modo --plan, --apply ou --check para habilitar aliases CADU globalmente sem sobrescrita. P06 é arquitetura, P13 implementação, P14 revisão e P24 medição. Um worker por recurso, governança MIKE e JARVIS separado.
+
+
+## Preparação contínua V3.2
+
+Aplicar `politicas/CONTEXTO_HARNESS_24H.md` uma vez por revisão. Cada fase atualiza só os registros afetados, o delta, a evidência e o próximo nó na fila existente. `scripts/prepare_harness.py` prepara/verifica contexto por allowlist e hashes; não executa tarefas nem comprova runtime 24h. Mapeamento P00–P30: `orquestracao/harness-stages.json`. Preservar fontes equivalentes e limites originais ao retomar. Evidência de scripts não substitui ensaio de host/runner.

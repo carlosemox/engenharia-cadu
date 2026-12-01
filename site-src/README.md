@@ -61,3 +61,8 @@ Preparação aprovada não significa runtime instalado ou modelo homologado.
 
 ## Capacidades selecionadas
 `python scripts/build_capabilities.py` gera `docs/capacidades/index*.html`, comandos traduzidos e arquivo ZIP de fontes selecionadas com suas licenças. Execute depois dos geradores anteriores. Fonte de conteúdo: `modulos/marketing/README*.md` e `integracoes/mastra/README*.md`. Fontes upstream preservam inglês; documentação operacional PT/EN/ES é equivalente. Pacote não instala nem executa modelos.
+
+
+## Contexto e preparação 3.2.0
+
+Após os geradores acima, executar `python scripts/build_harness_docs.py` para publicar a política e comando completos PT/EN/ES em `docs/harness-guide/`, além de sincronizar os downloads operacionais. Fontes: `politicas/CONTEXTO_HARNESS_24H*.md`, `comandos/PREPARAR_HARNESS*.md` e os comandos operacionais existentes. Os pacotes privados de projeto nunca entram no build.

@@ -45,5 +45,8 @@ Compare apenas alternativas que atendam restrições essenciais. Não pesquise �
 CONTEXTO E CONTINUIDADE V2.3
 Selecione um mecanismo por necessidade. Compare consulta ao código, memória de tarefas e filtro de saída separadamente. Confira cliente, revisão, dados, instalação global, hooks sobrepostos e retirada. Candidatos documentais estão em catalogo/CANDIDATOS_EFICIENCIA.md; sua presença não comprova integração.
 
+PREPARAÇÃO INCREMENTAL DO HARNESS — V3.2
+Registrar capacidades selecionadas, versões, custo permitido e alternativas. Reutilize registros existentes; entregue delta, fontes válidas e próxima ação conforme CONTEXTO_HARNESS_24H, carregada pelo contrato comum. Preparação não ativa execução 24h.
+
 ENCERRAMENTO DA ETAPA
 Entregue o resultado útil desta fase e um resumo com: situação (CONCLUIDO_NO_ESCOPO / PARCIAL / BLOQUEADO / AGUARDANDO_DECISAO); artefatos ou alterações; verificações realmente executadas e sua versão/ambiente; limites e pendências; próxima ação coberta pela autorização. Use NOT_RUN para teste não realizado. Registre tokens/custo somente quando observáveis; não converta estimativa em medição. Não repita o histórico inteiro e não prometa trabalho futuro ou em segundo plano sem processo real verificável. Quando a fase exigir entrevista, faça a pergunta pertinente em vez de encerrar prematuramente.

@@ -10,7 +10,7 @@ Codex é o coordenador principal. Use colaboradores somente quando houver frente
 
 ## Ambiente e roteamento de agentes
 
-Antes de escrever, confirme se a execução será pelo terminal, aplicativo do computador/Mac ou Cloud Code. Consulte `politicas/AMBIENTES_E_AGENTES.md`. Codex coordena por padrão; Cloud Code é ambiente; Gemini auxilia ou revisa; Antigravity executa tarefas agentic isoladas. Um único executor escreve em cada arquivo/branch por vez.
+Antes de escrever, confirme se a execução será pelo terminal, aplicativo do computador (Windows ou Mac) ou Cloud Code. Consulte `politicas/AMBIENTES_E_AGENTES.md`. Codex coordena por padrão; Cloud Code é ambiente; Gemini auxilia ou revisa; Antigravity executa tarefas agentic isoladas. Um único executor escreve em cada arquivo/branch por vez.
 
 ## Harness
 
@@ -69,3 +69,8 @@ Em cada tomada de projeto, identificar a pertinência de diagnóstico estrutural
 
 ## Integração ECC — seleção de especialistas (18/11/2026)
 No ambiente Claude Code, o ECC já habilitado é somente biblioteca de competências. Antes de acionar um agente ou skill, confirmar a necessidade, o limite de custo e permissão, a frente do projeto, o risco e se o mesmo trabalho já foi verificado. Usar politicas/ECC_INTEGRACAO_OPERACIONAL.md e manter a fila única do MIKE. Segurança, autorização por objeto/tenant, dados e cadeia de suprimentos sempre proporcionais ao risco. Não trocar P06 (arquitetura) por autorização de código P13. Nenhum hook do plugin é controle de autorização sem validação do ambiente.
+
+
+## Contexto por tarefa e preparação para 24 horas — V3.2
+
+Aplicar [Contexto e preparação do harness](CONTEXTO_HARNESS_24H.md) uma vez por revisão; reutilizar o pacote vigente da tarefa e registrar apenas o delta em cada etapa. Cada P00–P30 tem uma contribuição de preparação, sem executar todas as fases ou iniciar um runner por inferência. Usar o preparador determinístico quando adotado no projeto; retomar exige conferir fontes, efeitos e limites restantes.

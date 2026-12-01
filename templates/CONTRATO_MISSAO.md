@@ -19,3 +19,8 @@ Checkpoint, heartbeat/lease, identificação de efeitos externos, retomada, idem
 
 ## Encerramento
 Condição de escopo concluído, orçamento, quota, risco, falta de alçada e cancelamento. Relatório verificável; processos/recursos próprios; pendências; status de publicação separado.
+
+
+## Continuidade econômica — V3.2
+
+Referenciar pacote da tarefa, hash/revisão e invalidação; contribuição da fase em `orquestracao/harness-stages.json`; prazo absoluto e consumo restante; checkpoint incremental e próxima ação elegível. Reutilizar a fila e documentos existentes. [Campos de checkpoint](HARNESS_CHECKPOINT.md) e [configuração inativa](HARNESS_CONTEXT.example.json).

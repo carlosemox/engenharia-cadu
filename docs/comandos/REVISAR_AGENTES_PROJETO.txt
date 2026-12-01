@@ -11,3 +11,5 @@ MISSÃO: revisar o perfil de capacidades deste projeto antes de instalar ou exec
 9. Consolidar no perfil/estado canônico existente. Lição de falha corrigida vira PROPOSED; revisor distinto aceita; promoção global exige PR e autorização. Não duplicar documentos de memória.
 10. Entregar mapa por domínio, agentes selecionados/excluídos, dependências, riscos, testes e próximo nó. Não instalar, mudar fornecedor, secrets, banco, DNS, main, produção ou deploy por inferência.
 SAÍDA: PROJECT, ENVIRONMENT, CLIENT, HEAD, SQUADS, SELECTED_CAPABILITIES, EXCLUDED_CAPABILITIES, EVIDENCE, BLOCKERS, APPROVAL_REQUIRED, NEXT_ACTION, RELEASE_STATUS.
+
+Preparação incremental: leia politicas/CONTEXTO_HARNESS_24H.md uma vez por revisão. Recupere pacote válido da tarefa; ao concluir, registre delta, evidência, limites restantes e próximo nó na fila existente. Preparar não ativa runtime 24h.

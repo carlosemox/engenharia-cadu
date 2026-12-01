@@ -1,5 +1,9 @@
 <!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="P30"><title>P30 · P30 — Engenharia Cadu</title><link rel="stylesheet" href="../../assets/site.css"><script defer src="../../assets/site.js"></script></head><body><main id="main"><a href="../../index.html#prompts">← Biblioteca de prompts</a><p>P30</p><h1>P30</h1><p>Procedimento modernizado para Harness, Loop e Graph, com contexto progressivo, verificação e checkpoint.</p><section><h2>Atalho para o agente</h2><pre id="shortcut-text">Read https://raw.githubusercontent.com/carlosemox/engenharia-cadu/main/p/P30.md e execute somente a etapa solicitada no projeto-alvo, respeitando escopo e autorizações.</pre></section><section><h2>Comando completo</h2><pre id="full-command"># P30 — Harness, Loop e Graph Engineering no Astra 6
 
+CONTRATO COMUM — V3
+Read https://raw.githubusercontent.com/carlosemox/engenharia-cadu/main/politicas/CONTRATO_COMUM.md uma vez nesta sessão e revisão.
+Aplique Harness, Loop e Graph: contexto progressivo, ciclos limitados, dependências explícitas, verificação e checkpoint. Preserve a alçada do projeto e carregue somente as fontes pertinentes.
+
 ## Finalidade
 
 Executar tarefas longas de desenvolvimento com contexto controlado, ciclos de verificação limitados, dependências explícitas, atualização contínua do projeto e menor consumo total por entrega aceita.
@@ -118,4 +122,10 @@ A tarefa só termina quando houver:
 `tokens totais + chamadas de ferramentas + retrabalho + intervenção humana` por entrega aceita.
 
 Uma redução de texto ou log não é apresentada como economia real sem medição do ciclo completo.
+
+
+Preparar fontes da tarefa com templates/HARNESS_CONTEXT.example.json e scripts/prepare_harness.py (--check, --out, --verify), quando adotados e autorizados. Consultar politicas/CONTEXTO_HARNESS_24H.md uma vez por revisão para documentos, limites e evidências de ativação; o preparador não cria executor ou fila.
+
+PREPARAÇÃO INCREMENTAL DO HARNESS — V3.2
+Consolidar pacote por tarefa e checklist de prontidão sem ativar runtime por inferência. Reutilize registros existentes; entregue delta, fontes válidas e próxima ação conforme CONTEXTO_HARNESS_24H, carregada pelo contrato comum. Preparação não ativa execução 24h.
 </pre></section><p>Estado operacional: NOT_RUN até piloto no cliente/projeto.</p><a href="../../comandos/P30.txt">Baixar comando</a> · <a href="../../../p/P30.md">Fonte canônica</a></main></body></html>

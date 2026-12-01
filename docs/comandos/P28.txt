@@ -30,5 +30,8 @@ Contrato da capacidade, dados/fontes, regras e premissas, responsabilidades, int
 ECONOMIA ESPECÍFICA
 Use extração estruturada, cálculos e comparação por ferramenta, mantendo contexto técnico pertinente. Reprocesse somente revisões alteradas quando possível, sem ignorar dependências. A economia não justifica ler apenas parte crítica de um projeto e declarar análise integral.
 
+PREPARAÇÃO INCREMENTAL DO HARNESS — V3.2
+Indexar escopo de engenharia, documentos, responsáveis e rastreabilidade. Reutilize registros existentes; entregue delta, fontes válidas e próxima ação conforme CONTEXTO_HARNESS_24H, carregada pelo contrato comum. Preparação não ativa execução 24h.
+
 ENCERRAMENTO DA ETAPA
 Entregue o resultado útil desta fase e um resumo com: situação (CONCLUIDO_NO_ESCOPO / PARCIAL / BLOQUEADO / AGUARDANDO_DECISAO); artefatos ou alterações; verificações realmente executadas e sua versão/ambiente; limites e pendências; próxima ação coberta pela autorização. Use NOT_RUN para teste não realizado. Registre tokens/custo somente quando observáveis; não converta estimativa em medição. Não repita o histórico inteiro e não prometa trabalho futuro ou em segundo plano sem processo real verificável. Quando a fase exigir entrevista, faça a pergunta pertinente em vez de encerrar prematuramente.

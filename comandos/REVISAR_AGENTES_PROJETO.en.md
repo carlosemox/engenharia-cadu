@@ -15,4 +15,6 @@ MISSION: review this project's capability profile before installing or executing
 9. Update the existing canonical project profile and state. Lessons start PROPOSED; a different reviewer accepts them. Global promotion requires a PR and publication authorization. Avoid duplicate memory documents.
 10. Return domain map, included/excluded capabilities, dependencies, risks, tests and next task. Never infer permission to install, change provider, secrets, database, DNS, main, production or deploy.
 OUTPUT: PROJECT, ENVIRONMENT, CLIENT, HEAD, SQUADS, SELECTED_CAPABILITIES, EXCLUDED_CAPABILITIES, EVIDENCE, BLOCKERS, APPROVAL_REQUIRED, NEXT_ACTION, RELEASE_STATUS.
+
+Incremental preparation: read politicas/CONTEXTO_HARNESS_24H.en.md once per revision. Recover a valid task packet; at completion record the delta, evidence, remaining limits and next node in the existing queue. Preparation does not activate a 24-hour runtime.
 ```

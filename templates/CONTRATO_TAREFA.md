@@ -24,3 +24,8 @@ Estado; artefatos/diff; versão/ambiente; checks realmente executados; achados; 
 ## Recuperação e economia V2.3
 
 Fontes e condições de invalidação; índice derivado e fallback; limite de tentativas; critério observável de progresso; contribuição de cada agente; origem/semântica dos contadores. Preservar status de saída e acesso aos logs completos. Aprendizados candidatos exigem evidência e escopo antes de reutilização.
+
+
+## Continuidade econômica — V3.2
+
+Referenciar pacote da tarefa, hash/revisão e invalidação; contribuição da fase em `orquestracao/harness-stages.json`; prazo absoluto e consumo restante; checkpoint incremental e próxima ação elegível. Reutilizar a fila e documentos existentes. [Campos de checkpoint](HARNESS_CHECKPOINT.md) e [configuração inativa](HARNESS_CONTEXT.example.json).

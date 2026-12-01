@@ -29,5 +29,8 @@ Matriz de jornadas e critérios, evidências da versão em staging, revisão vis
 ECONOMIA ESPECÍFICA
 Não reprovisione tudo para repetir um cenário. Reutilize contas/fixtures seguras, cache de dependências e artefato quando válido. Amplie testes diante de mudança ou risco, não para preencher contagem. Use polling/eventos de implantação sem desperdiçar chamadas de modelo. P16 só inicia publicação produtiva após seu próprio GO.
 
+PREPARAÇÃO INCREMENTAL DO HARNESS — V3.2
+Vincular evidências de jornadas e integrações à versão homologada. Reutilize registros existentes; entregue delta, fontes válidas e próxima ação conforme CONTEXTO_HARNESS_24H, carregada pelo contrato comum. Preparação não ativa execução 24h.
+
 ENCERRAMENTO DA ETAPA
 Entregue o resultado útil desta fase e um resumo com: situação (CONCLUIDO_NO_ESCOPO / PARCIAL / BLOQUEADO / AGUARDANDO_DECISAO); artefatos ou alterações; verificações realmente executadas e sua versão/ambiente; limites e pendências; próxima ação coberta pela autorização. Use NOT_RUN para teste não realizado. Registre tokens/custo somente quando observáveis; não converta estimativa em medição. Não repita o histórico inteiro e não prometa trabalho futuro ou em segundo plano sem processo real verificável. Quando a fase exigir entrevista, faça a pergunta pertinente em vez de encerrar prematuramente.

@@ -15,4 +15,6 @@ MISIÓN: revisar el perfil de capacidades antes de instalar o ejecutar agentes.
 9. Actualizar perfil y estado canónicos existentes. Lecciones empiezan PROPOSED; otro revisor las acepta. Promoción global exige PR y autorización de publicación. No duplicar documentos de memoria.
 10. Entregar mapa por dominio, capacidades seleccionadas/excluidas, dependencias, riesgos, pruebas y siguiente tarea. No inferir permiso para instalar, cambiar proveedor, secrets, base de datos, DNS, main, producción o deploy.
 SALIDA: PROJECT, ENVIRONMENT, CLIENT, HEAD, SQUADS, SELECTED_CAPABILITIES, EXCLUDED_CAPABILITIES, EVIDENCE, BLOCKERS, APPROVAL_REQUIRED, NEXT_ACTION, RELEASE_STATUS.
+
+Preparación incremental: lea politicas/CONTEXTO_HARNESS_24H.es.md una vez por revisión. Recupere un paquete válido; al terminar registre delta, evidencia, límites restantes y próximo nodo en la cola existente. Preparar no activa un runtime de 24 horas.
 ```

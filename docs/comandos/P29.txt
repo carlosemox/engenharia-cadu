@@ -1,5 +1,9 @@
 # P29 — Proteção contra exposição, clonagem e engenharia reversa
 
+CONTRATO COMUM — V3
+Read https://raw.githubusercontent.com/carlosemox/engenharia-cadu/main/politicas/CONTRATO_COMUM.md uma vez nesta sessão e revisão.
+Aplique Harness, Loop e Graph: contexto progressivo, ciclos limitados, dependências explícitas, verificação e checkpoint. Preserve a alçada do projeto e carregue somente as fontes pertinentes.
+
 ## Finalidade
 
 Auditar e reduzir a exposição de código, regras comerciais, segredos, modelos de dados, prompts, integrações e artefatos publicados. O objetivo é aumentar o custo da clonagem e reduzir o impacto de uma cópia, sem prometer invulnerabilidade.
@@ -41,3 +45,7 @@ O Blind LLM Agents (BLA) pode ser avaliado como camada opcional para artefatos p
 ## Limite
 
 Nenhuma proteção de cliente impede completamente análise humana ou cópia de uma aplicação pública. A decisão de release deve registrar os riscos residuais.
+
+
+PREPARAÇÃO INCREMENTAL DO HARNESS — V3.2
+Registrar modelo de ameaça, limites da proteção e evidências do candidato. Reutilize registros existentes; entregue delta, fontes válidas e próxima ação conforme CONTEXTO_HARNESS_24H, carregada pelo contrato comum. Preparação não ativa execução 24h.

@@ -34,3 +34,8 @@ Um coordenador integra; especialistas são ativados para entregas independentes.
 Contabilizar coordenador, executores, revisores, preparação, indexação, retomadas e tentativas malsucedidas. Separar input/output/cache e raciocínio quando o provedor os expõe; respeitar a semântica de inclusão de cada campo para não contar duas vezes. Custo de assinatura, custo estimado e cobrança de API são grandezas distintas. Bytes/4 é proxy, não contador faturado. Medição ausente é null/NOT_OBSERVED, nunca zero.
 
 Usar [protocolo do case](../avaliacoes/CASE_EFICIENCIA.md) e P24. Promover uma integração somente com compatibilidade, autorização e benefício incremental verificados. Não ativar múltiplos hooks de recuperação/filtro sem comprovar composição e retirada.
+
+
+## Aplicação por tarefa — V3.2
+
+[Contexto e preparação do harness](CONTEXTO_HARNESS_24H.md) operacionaliza esta política: pacote explícito, hashes e invalidação, checkpoint incremental, consumo não observado como null, espera sem chamadas LLM e preparação progressiva em P00–P30. O limite de bytes é orçamento editorial do pacote; não é contagem de tokens nem teto financeiro. Usar `scripts/prepare_harness.py` na cópia fixada do método e avaliar o resultado com P24.

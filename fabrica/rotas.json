@@ -1,5 +1,5 @@
 {
-  "version": "2.3.0",
+  "version": "3.2.0",
   "kind": "prompt_factory_not_execution_runtime",
   "modes": {
     "auto": {
@@ -187,6 +187,19 @@
         "P24"
       ],
       "goal": "Analisar, selecionar especialistas ECC, planejar e executar somente slices autorizados com segurança e evidências."
+    },
+    "preparar-harness": {
+      "label": "Preparar contexto e harness 24h",
+      "labels": {
+        "pt": "Preparar contexto e harness 24h",
+        "en": "Prepare context and 24-hour harness",
+        "es": "Preparar contexto y harness de 24 horas"
+      },
+      "procedure": "comandos/PREPARAR_HARNESS.md",
+      "stages": [
+        "P30"
+      ],
+      "goal": "Organizar fontes, pacote por tarefa e checkpoint; apontar evidências de prontidão sem iniciar runtime por inferência."
     }
   }
 }

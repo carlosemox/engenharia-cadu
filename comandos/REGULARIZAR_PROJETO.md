@@ -21,6 +21,8 @@ MISSÃO: auditar o código e a organização de um projeto em andamento e propor
 11. ACEITE E PUBLICAÇÃO. Verificações proporcionais rodam apenas em ambiente confiável e autorizado, separadas da CLI de auditoria; preservar exit codes, recibos e limites de cobertura. Revisor independente confere o candidato identificado. Consolidar no estado existente: decisões, evidências sanitizadas, testes PASS/FAIL/NOT_RUN/INCONCLUSIVE, riscos, próximo nó e checkpoint. Publicar somente arquivos, branch, destino e operação especificamente autorizados; implementação não concede commit/push/merge/deploy, testes verdes não concedem produção. Não copiar relatórios privados para a central pública. Sem autorização, retornar plano/diff revisável e parar no gate.
 
 SAÍDA: PROJECT, ENVIRONMENT, CLIENT, SOURCE_REVISION, HEAD, COVERAGE, EQUIVALENT_ARTIFACTS, FINDINGS, PROPOSED_TASKS, DS_CONTRACT, STACK, GRAPHY=NOT_VERIFIED, LOOP=NOT_VERIFIED, ACTUAL_AGENTS, REVIEW, BLOCKERS, BUDGET, NEXT_READY_TASK, RELEASE_STATUS. Não certificar conformidade nem ausência de vulnerabilidades.
+
+Preparação incremental: leia politicas/CONTEXTO_HARNESS_24H.md uma vez por revisão. Recupere pacote válido da tarefa; ao concluir, registre delta, evidência, limites restantes e próximo nó na fila existente. Preparar não ativa runtime 24h.
 ```
 
 ## Capacidades de marketing selecionadas

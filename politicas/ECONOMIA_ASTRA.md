@@ -42,3 +42,8 @@ Fontes oficiais consultadas: [revisão de prompts/skills para Astra](https://dev
 
 ## Roteamento econômico Claude Code por slice (17/11/2026)
 O perfil Claude Code é **opt-in** e não substitui o modelo principal já escolhido. Na triagem: script determinístico ou Haiku 5.5, quando autorizado; em arquitetura e implementação: Sonnet 5.5 por slice; revisão independente: Sonnet 5.5. Escalar a Opus 5.5/Fable 5.2 só com justificativa, avaliação e alçada para custo. Comparar custo e quota por entrega aceita, incluindo tokens de subagentes/teams, testes e retrabalho. Preferir um worker; agent teams experimentais acrescentam custo e não são rotina padrão. Preservar ZERO-COST-FIRST e a alternativa local Ollama quando autorizada, sem presumir compatibilidade nem enviar dados indevidos. Ver [política específica](UNTANGLE_CLAUDE_SLICES.md).
+
+
+## Aplicação por tarefa — V3.2
+
+[Contexto e preparação do harness](CONTEXTO_HARNESS_24H.md) operacionaliza esta política: pacote explícito, hashes e invalidação, checkpoint incremental, consumo não observado como null, espera sem chamadas LLM e preparação progressiva em P00–P30. O limite de bytes é orçamento editorial do pacote; não é contagem de tokens nem teto financeiro. Usar `scripts/prepare_harness.py` na cópia fixada do método e avaliar o resultado com P24.

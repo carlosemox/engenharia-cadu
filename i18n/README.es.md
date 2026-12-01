@@ -281,6 +281,14 @@ Diez skills principales y una referencia de apoyo, con origen, licencias y hashe
 
 [Marketing](../modulos/marketing/README.es.md) · [Mastra](../integracoes/mastra/README.es.md) · [Web](https://carlosemox.github.io/engenharia-cadu/capacidades/index.es.html)
 
+### Contexto por tarea y preparación continua — 3.2.0
+
+2026-12-01
+
+Cada comando prepara continuidad: fuentes seleccionadas, paquete verificable, delta y próximo nodo en la cola existente. El preparador reduce lecturas repetidas sin truncar criterios; activar 24 horas depende de controles y evidencias en el host real.
+
+[Preparar proyecto](../comandos/PREPARAR_HARNESS.es.md) · [Guía completa](https://carlosemox.github.io/engenharia-cadu/harness-guide/index.es.html)
+
 <!-- section:evolucao -->
 ## 13 / Construye una base capaz de evolucionar
 

@@ -1,3 +1,11 @@
+## Contexto por tarefa e preparação contínua 3.2.0 — 2026-12-01
+
+- P00–P30 deixam contribuição específica para continuidade; entradas e fábrica usam pacote por tarefa e checkpoint incremental.
+- Política e comando de preparação publicados em PT/EN/ES; preservação de fontes equivalentes, fila única, limites e autorização vigente.
+- Preparador determinístico com allowlist, ranges, orçamento em bytes, hashes, invalidação e verificação de pacotes privados; sem execução de tarefas ou ativação de runtime.
+- Checklist de evidências de host, adapter, isolamento, fila, parada, recuperação, orçamento, revisão, efeitos externos e backup.
+- Nenhuma economia percentual, execução 24h em produto ou migração Windows/VPS inferida desta atualização.
+
 ## Ambiente Windows e documentação trilíngue 3.1.0 — 2026-11-28
 
 - Atualizado o gate de ambiente para Windows e Mac; sistema operacional já informado não deve ser perguntado novamente.
