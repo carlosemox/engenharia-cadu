@@ -43,3 +43,7 @@ Atualização das políticas existentes permanece no mesmo arquivo; o módulo no
 [Comando de preparação](comandos/PREPARAR_HARNESS.md) · [Política PT/EN/ES](politicas/CONTEXTO_HARNESS_24H.md) · [Contribuição de cada etapa](orquestracao/harness-stages.json) · [Preparador determinístico](scripts/prepare_harness.py).
 
 A fábrica inclui `preparar-harness`; cada comando mantém fontes, delta e próximo nó. A preparação usa a fila existente e precede a ativação comprovada no host real.
+
+## Homologação do MIKE desde P01
+
+[Trilha H01–H09](politicas/HOMOLOGACAO_MIKE.md) · [Comando inicial](comandos/HOMOLOGAR_MIKE_P01.md) · [Registro de evidência](templates/MIKE_HOMOLOGACAO.md). Entrada única, ensaios reais e transições pelo controlador existente.

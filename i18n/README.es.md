@@ -289,6 +289,15 @@ Cada comando prepara continuidad: fuentes seleccionadas, paquete verificable, de
 
 [Preparar proyecto](../comandos/PREPARAR_HARNESS.es.md) · [Guía completa](https://carlosemox.github.io/engenharia-cadu/harness-guide/index.es.html)
 
+
+### Homologación de MIKE desde P01 — 3.3.0
+
+2026-12-01
+
+Nueve hitos H01–H09, pruebas T01–T12 y transiciones automáticas. La ruta prepara y verifica el runtime real; publicación no significa homologación.
+
+[H01–H09 / P01](https://carlosemox.github.io/engenharia-cadu/mike-homologacao/index.es.html)
+
 <!-- section:evolucao -->
 ## 13 / Construye una base capaz de evolucionar
 

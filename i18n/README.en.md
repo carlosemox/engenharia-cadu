@@ -289,6 +289,15 @@ Every command prepares continuity: selected sources, a verifiable packet, a delt
 
 [Prepare a project](../comandos/PREPARAR_HARNESS.en.md) · [Full guide](https://carlosemox.github.io/engenharia-cadu/harness-guide/index.en.html)
 
+
+### MIKE qualification starting at P01 — 3.3.0
+
+2026-12-01
+
+Nine gates H01–H09, tests T01–T12 and automatic task transitions. The route prepares and verifies the actual runtime; publication does not mean qualification.
+
+[H01–H09 / P01](https://carlosemox.github.io/engenharia-cadu/mike-homologacao/index.en.html)
+
 <!-- section:evolucao -->
 ## 13 / Build a foundation that can evolve
 

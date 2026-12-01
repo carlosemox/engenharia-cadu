@@ -66,3 +66,5 @@ Preparação aprovada não significa runtime instalado ou modelo homologado.
 ## Contexto e preparação 3.2.0
 
 Após os geradores acima, executar `python scripts/build_harness_docs.py` para publicar a política e comando completos PT/EN/ES em `docs/harness-guide/`, além de sincronizar os downloads operacionais. Fontes: `politicas/CONTEXTO_HARNESS_24H*.md`, `comandos/PREPARAR_HARNESS*.md` e os comandos operacionais existentes. Os pacotes privados de projeto nunca entram no build.
+
+O mesmo gerador publica a trilha MIKE 3.3.0 em `docs/mike-homologacao/` e os downloads `HOMOLOGAR_MIKE_P01*.txt`, a partir da política `HOMOLOGACAO_MIKE*.md` e dos comandos correspondentes. Não publica evidências privadas ou inicia pilotos.
